@@ -1,0 +1,196 @@
+﻿/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: 
+   Date:   
+   
+   Filename: lake_styles.css
+*/
+
+/* Reset and Base Styles */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+/* Header Styles */
+header {
+    background-color: #fff;
+    border-bottom: 2px solid #8B4513;
+}
+
+header > nav {
+    background-color: #69406c;
+    border-top: 1px solid #8B4513;
+}
+
+header > nav > ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+header > nav > ul > li {
+    display: table-cell;
+    text-align: center;
+    border-right: 1px solid #69406c;
+}
+
+header > nav > ul > li:last-child {
+    border-right: none;
+}
+
+header > nav a {
+    color: #FFF8DC;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    padding: 12px 15px;
+    font-size: 14px;
+}
+
+header > nav a:hover {
+    background-color: #556B2F;
+}
+
+/* Main Content Styles */
+section#leftcol {
+    padding: 20px;
+}
+
+section#leftcol h1 {
+    color: #8B4513;
+    border-bottom: 2px solid #D2B48C;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+section#leftcol p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+section#leftcol em {
+    font-style: italic;
+    color: #8B4513;
+}
+
+section#leftcol aside {
+    background-color: #F5F5DC;
+    padding: 15px;
+    margin: 20px 0;
+    border: 1px solid #D2B48C;
+    border-radius: 3px;
+}
+
+section#leftcol aside h1 {
+    color: #2F4F4F;
+    margin-top: 0;
+    font-size: 18px;
+    border-bottom: 1px solid #D2B48C;
+    padding-bottom: 5px;
+}
+
+section#leftcol aside h2 {
+    color: #8B4513;
+    font-size: 16px;
+    margin: 10px 0 5px 0;
+}
+
+section#leftcol aside ul {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+section#leftcol aside li {
+    margin-bottom: 8px;
+    color: #2F4F4F;
+}
+
+section#leftcol aside a {
+    color: #8B4513;
+    text-decoration: none;
+}
+
+section#leftcol aside a:hover {
+    text-decoration: underline;
+}
+
+/* Right Column Styles */
+section#rightcol {
+    background-color: #F5F5DC;
+    padding: 0;
+    border-left: 1px solid #D2B48C;
+}
+
+section#rightcol nav {
+    padding: 15px;
+}
+
+section#rightcol nav h2 {
+    color: #2F4F4F;
+    background-color: #D2B48C;
+    padding: 8px 12px;
+    margin: 20px 0 10px 0;
+    font-size: 16px;
+    border-radius: 3px;
+}
+
+section#rightcol nav ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0 0 20px 0;
+}
+
+section#rightcol nav li {
+    margin-bottom: 6px;
+    padding-left: 12px;
+}
+
+section#rightcol nav a {
+    color: #2F4F4F;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+section#rightcol nav a:hover {
+    color: #8B4513;
+    text-decoration: underline;
+}
+
+section#rightcol blockquote {
+    background-color: #FFF8DC;
+    padding: 20px;
+    margin: 20px 15px;
+    border: 1px solid #D2B48C;
+    border-left: 4px solid #8B4513;
+    font-style: italic;
+    color: #2F4F4F;
+    line-height: 1.5;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #2F4F4F;
+    color: #FFF8DC;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    border-top: 2px solid #8B4513;
+    font-size: 14px;
+}
+
+footer em {
+    font-style: normal;
+    font-weight: bold;
+    color: #D2B48C;
+}
